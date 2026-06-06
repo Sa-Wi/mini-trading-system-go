@@ -1,4 +1,4 @@
-module belajar-goroutine
+module mini-trading-system-go
 
 go 1.25.5
 

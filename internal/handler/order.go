@@ -1,9 +1,9 @@
 package handler
 
 import (
-	"belajar-goroutine/internal/model"
-	"belajar-goroutine/internal/repository"
 	"encoding/json"
+	"mini-trading-system-go/internal/model"
+	"mini-trading-system-go/internal/repository"
 	"net/http"
 )
 

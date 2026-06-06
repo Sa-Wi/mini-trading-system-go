@@ -1,7 +1,7 @@
 package repository
 
 import (
-	"belajar-goroutine/internal/model"
+	"mini-trading-system-go/internal/model"
 	"sync"
 )
 

@@ -1,8 +1,8 @@
 package engine
 
 import (
-	"belajar-goroutine/internal/model"
 	"fmt"
+	"mini-trading-system-go/internal/model"
 	"time"
 
 	"github.com/google/uuid"

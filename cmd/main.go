@@ -1,11 +1,11 @@
 package main
 
 import (
-	"belajar-goroutine/internal/engine"
-	"belajar-goroutine/internal/handler"
-	"belajar-goroutine/internal/model"
-	"belajar-goroutine/internal/repository"
 	"fmt"
+	"mini-trading-system-go/internal/engine"
+	"mini-trading-system-go/internal/handler"
+	"mini-trading-system-go/internal/model"
+	"mini-trading-system-go/internal/repository"
 	"net/http"
 )
 
